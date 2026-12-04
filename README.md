@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/cyberpunk-neon.svg" alt="alessandro de jongh — cyberpunk profile" width="100%" />
+  <img src="./assets/cyberpunk-neon.svg" alt="alessandro — cyberpunk profile" width="100%" />
 </p>
 
 ### // whoami
