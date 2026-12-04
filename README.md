@@ -2,16 +2,13 @@
   <img src="./assets/cyberpunk-neon.svg" alt="alessandro — cyberpunk profile" width="100%" />
 </p>
 
-### // whoami
-
-Student in machine learning
+### whoami
+I am Alessandro De Jongh,Student in machine learning
 
 ### // currently
 
-- shipping the design system...
-- shipping the design system...
-- shipping the design system...
+- working on tailorquant kernel
 
 ### // contact
 
-`` · `@` · `alessandrojongh@gmail.com`
+`` `alessandrojongh@gmail.com`
