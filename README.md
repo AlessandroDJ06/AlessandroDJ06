@@ -1,45 +1,5 @@
 <div align="center">
 
-<table width="100%">
-<tr>
-<td width="64%" valign="middle">
-<p><sub>RECRUITER SIGNAL BRIEF · alessandrodj06</sub></p>
-<h1>alessandro de jongh</h1>
-<h2>Frontend or full-stack engineer</h2>
-<p>Applied computer science student @ Karel De Grote hogeschool</p>
-<p><strong>● Building and sharing work in public</strong></p>
-
-<p><a href="https://github.com/alessandrodj06">GitHub</a></p>
-</td>
-<td width="36%" valign="middle" align="center">
-<img src="https://avatars.githubusercontent.com/u/223748873?u=213e4bae2cc684cc4ad7542657f0c524cded803c&amp;v=4" width="180" alt="alessandro de jongh GitHub avatar" />
-</td>
-</tr>
-</table>
-</div>
-
-<h2>What teams can evaluate quickly</h2>
-
-<table width="100%">
-<tr>
-<td width="33%" valign="top"><h3>Public proof</h3><p>12 repositories · 2 stars</p></td>
-<td width="33%" valign="top"><h3>Momentum</h3><p>840 contributions · 194 active days</p></td>
-</tr>
-</table>
-
-<p><sub>Applied computer science student @ Karel De Grote hogeschool</sub></p>
-
-<h2>Proof at a glance</h2>
-
-<table width="100%">
-<tr>
-<td width="25%" align="center"><strong>12</strong><br /><sub>Repositories</sub></td>
-<td width="25%" align="center"><strong>2</strong><br /><sub>Stars</sub></td>
-<td width="25%" align="center"><strong>840</strong><br /><sub>Contributions</sub></td>
-<td width="25%" align="center"><strong>9</strong><br /><sub>Followers</sub></td>
-</tr>
-</table>
-
 <p align="center">
 <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=alessandrodj06"><picture>
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=alessandrodj06&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F223748873%3Fu%3D213e4bae2cc684cc4ad7542657f0c524cded803c%26v%3D4&v=recruiter-stats-1&mode=light" />
